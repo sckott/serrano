@@ -30,7 +30,7 @@ Gem::Specification.new do |s|
   s.add_development_dependency "standard", "~> 1.54"
   s.add_development_dependency "test-unit", "~> 3.7", ">= 3.7.7"
   s.add_development_dependency "vcr", "~> 6.4"
-  s.add_development_dependency "webmock", "~> 3.26", ">= 3.26.1"
+  s.add_development_dependency "webmock", ">= 3.26.1", "~> 4.2"
 
   s.add_runtime_dependency "faraday", "~> 2.14", ">= 2.14.1"
   s.add_runtime_dependency "faraday-follow_redirects", "~> 0.5.0"
